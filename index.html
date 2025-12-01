@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Restaurant</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+	<div class="logo"> 
+	<h3> Thanjai.res </h3>
+	</div>
+    <nav>
+      <a class="p1" href="index.html">Home</a>
+      <a class="p2" href="about.html">About</a>
+      <a class="p3" href="menu.html">Menu</a>
+      <a class="p4" href="reservation.html">Reservation</a>
+      <a class="p5" href="contact.html">Contact</a>
+    </nav>
+  </header>
+  
+
+  <section class="hero">
+    <h2>Welcome to Thanjai,</h2>
+    <p>At Thanjai, we celebrate the vibrant and diverse cuisine of South India.
+From aromatic curries and crispy dosas to flavorful biryanis and traditional tiffin dishes, every plate is crafted with authentic spices and freshly prepared ingredients.
+We bring you an immersive dining experience that captures the essence of South India's bold flavors, rich colors, and unforgettable taste.</p>
+  </section>
+<section class= "explore">
+
+<h1> Explore Our Atmosphere </h1>
+<div class="slideshow-container">
+        
+        <div class="mySlides fade">
+            <img src="images2/exp1.jpeg" alt="First Slide: Restaurant Interior">
+        </div>
+
+        <div class="mySlides fade">
+            <img src="images2/exp1.jpeg" alt="Second Slide: Signature Dish">
+        </div>
+
+        <div class="mySlides fade">
+            <img src="images2/exp1.jpeg" alt="Third Slide: Exterior View">
+        </div>
+
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+
+    <div style="text-align:center; padding-top: 15px;">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+
+    <script>
+        let slideIndex = 1;
+        showSlides(slideIndex);
+
+        function plusSlides(n) {
+          showSlides(slideIndex += n);
+        }
+
+        function currentSlide(n) {
+          showSlides(slideIndex = n);
+        }
+
+        function showSlides(n) {
+          let i;
+          let slides = document.getElementsByClassName("mySlides");
+          let dots = document.getElementsByClassName("dot");
+          
+          if (n > slides.length) {slideIndex = 1}
+          if (n < 1) {slideIndex = slides.length}
+          
+          for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+          }
+          
+          for (i = 0; i < dots.length; i++) {
+            dots[i].className = dots[i].className.replace(" active", "");
+          }
+          
+          slides[slideIndex-1].style.display = "block";  
+          dots[slideIndex-1].className += " active";
+        }
+    </script>
+
+ </section>
+
+
+  <footer>
+    <p>©Thanjai.res | All rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,378 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color:DarkRed;
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h3 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin-left: 10px;
+    transition: background-color 0.3s;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: #795548; 
+}
+
+.hero {
+    background: url('../images2/hero_bg.jpeg') no-repeat center center/cover;
+    color: FloraWhite;
+    padding: 100px 5%;
+    text-align: center;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h2 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.hero p {
+    font-size: 1.2em;
+    max-width: 800px;
+    margin: 0 auto;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.explore {
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.explore h1 {
+    margin-bottom: 30px;
+    color: #5C4033;
+}
+
+.slideshow-container {
+    max-width: 800px;
+    position: relative;
+    margin: auto;
+    overflow: hidden;
+    border: 5px solid #ccc;
+    border-radius: 8px;
+}
+
+.mySlides {
+    display: none;
+}
+
+.mySlides img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+
+.dot {
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 0 5px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+    background-color: #5C4033;
+}
+
+
+
+.menu {
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.menu h1 {
+    color: #5C4033;
+    margin-bottom: 40px;
+}
+
+.menu-item {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+    width: 30%; 
+    min-width: 280px; 
+    vertical-align: top;
+}
+
+.menu-item h3 {
+    color: #5C4033;
+    margin-top: 0;
+}
+
+.menu-item img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.content, .difference {
+    padding: 50px 10%;
+    text-align: left;
+}
+
+.content h2, .difference h1 {
+    color: #5C4033;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.about {
+    text-align: center;
+    padding: 0 5% 50px;
+}
+
+.about .res {
+    max-width: 80%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.form-section {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.form-section h2 {
+    color: #5C4033;
+    margin-bottom: 20px;
+}
+
+#reservationForm label {
+    display: block;
+    text-align: left;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+#reservationForm input[type="text"],
+#reservationForm input[type="tel"],
+#reservationForm input[type="date"],
+#reservationForm input[type="time"],
+#reservationForm input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+#reservationForm button {
+    background-color: #A0522D; 
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s;
+}
+
+#reservationForm button:hover {
+    background-color: #8B4513; 
+}
+
+#message {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+
+
+.contact-us-section {
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.contact-us-section h1 {
+    color: #5C4033;
+    margin-bottom: 40px;
+}
+
+.contact-map-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-info-container {
+    flex: 1; 
+    text-align: left;
+}
+
+.map-embed-container {
+    flex: 1.5; 
+    height: 450px;
+}
+
+.info-block {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.info-block h2 {
+    color: #A0522D;
+    margin-top: 0;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 10px;
+}
+
+.map-embed-container iframe {
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+}
+
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    
+    header {
+        flex-direction: column; 
+        padding: 15px 0;
+    }
+    
+    .logo {
+        margin-bottom: 10px;
+    }
+    
+    nav {
+        width: 100%; 
+        display: flex;
+        flex-direction: column; 
+    }
+
+    nav a {
+        padding: 10px 0;
+        margin: 0;
+        border-top: 1px solid #795548;
+        text-align: center;
+    }
+    nav a:last-child {
+        border-bottom: 1px solid #795548;
+    }
+
+    .menu-item {
+        width: 90%; 
+        margin: 15px auto;
+        display: block;
+    }
+
+    .contact-map-wrapper {
+        flex-direction: column; 
+        gap: 20px;
+    }
+    
+    .map-embed-container {
+        height: 300px; 
+    }
+
+    .about .res {
+        max-width: 100%;
+    }
+    
+    .hero h2 {
+        font-size: 2em;
+    }
+    
+    .hero p {
+        font-size: 1em;
+    }
+    
+    .form-section {
+        margin: 20px 5%;
+        padding: 20px;
+    }
+}
+@media (max-width: 480px) {
+    
+    .hero {
+        padding: 50px 5%;
+    }
+    
+    .logo h3 {
+        font-size: 1.5em;
+    }
+}
